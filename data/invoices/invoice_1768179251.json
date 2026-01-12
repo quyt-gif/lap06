@@ -1,0 +1,21 @@
+{
+    "customer": {
+        "name": "ĐỖ ĐỨC QUYẾT",
+        "email": "doducquyetk98@gmail.com",
+        "phone": "0355763518"
+    },
+    "items": [
+        {
+            "name": "gym",
+            "qty": "2",
+            "price": "23.000",
+            "total": 46
+        }
+    ],
+    "subtotal": 46,
+    "discount": 1,
+    "vat": 0,
+    "total": 45.54,
+    "payment": "Tiền mặt",
+    "time": "2026-01-12 01:54:11"
+}
